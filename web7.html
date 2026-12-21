@@ -1118,7 +1118,7 @@
             <div class="ai-chatbot">
                 <div class="chatbot-header">
                     <i class="fas fa-robot" aria-hidden="true"></i>
-                    <h3>Fitzyouth AI Assistant</h3>
+                    <h3>Fitzyouth Assistant · Scripted demo</h3>
                 </div>
                 <div class="chatbot-messages">
                     <div class="message">
@@ -1423,7 +1423,8 @@
                     // Add user message
                     const userMessageDiv = document.createElement('div');
                     userMessageDiv.className = 'message';
-                    userMessageDiv.innerHTML = `<div class="user-message">${message}</div>`;
+                    userMessageDiv.classList.add('user-message');
+                    userMessageDiv.textContent = message;
                     chatMessages.appendChild(userMessageDiv);
                     
                     // Clear input
@@ -1445,7 +1446,8 @@
                             response = `I understand you're asking about "${message}". As your AI health assistant, I can analyze your athletic performance, provide personalized training recommendations, and help you track your progress toward your fitness goals.`;
                         }
                         
-                        botMessageDiv.innerHTML = `<div class="bot-message">${response}</div>`;
+                        botMessageDiv.classList.add('bot-message');
+                        botMessageDiv.textContent = response;
                         chatMessages.appendChild(botMessageDiv);
                         chatMessages.scrollTop = chatMessages.scrollHeight;
                     }, 1000);
