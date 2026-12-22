@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HealthSync - AI-Powered Health & Fitness Tracker</title>
+    <title>Fitzyouth | Fitness dashboard demo</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
@@ -702,6 +702,9 @@
             transform: translateY(-3px);
             outline: none;
         }
+    section {scroll-margin-top: 90px}
+        .skill-video {padding:1rem;text-align:center}
+        .progress-fill {white-space:nowrap}
     </style>
 </head>
 <body>
@@ -727,27 +730,23 @@
             </div>
             <nav>
                 <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Dashboard</a></li>
-                    <li><a href="#">Workouts</a></li>
-                    <li><a href="#">Nutrition</a></li>
-                    <li><a href="#">Therapy</a></li>
-                    <li><a href="#">Athlete Skills</a></li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#main-content">Dashboard</a></li>
+                    <li><a href="#skills">Athlete Skills</a></li>
+                    <li><a href="#goals">Goals</a></li>
+                    <li><a href="#assistant">Assistant</a></li>
                 </ul>
             </nav>
-            <div class="user-actions">
-                <button class="btn btn-outline">Log In</button>
-                <button class="btn btn-primary">Sign Up</button>
-            </div>
+            <a class="btn btn-outline" href="https://github.com/Avinash7981/SIH#readme">Project guide</a>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="hero">
+    <section class="hero" id="home">
         <div class="container">
-            <h1>AI-Powered Health & Fitness Tracking</h1>
-            <p>Sync your fitness devices, get personalized AI recommendations, and achieve your health goals with our all-in-one wellness platform.</p>
-            <button class="btn btn-primary">Get Started</button>
+            <h1>Explore a sample fitness dashboard</h1>
+            <p>Compare fictional training sessions, explore activity charts and try a scripted assistant. No account or health data needed.</p>
+            <a class="btn btn-primary" href="#main-content">Get Started</a>
         </div>
     </section>
 
@@ -805,7 +804,7 @@
     <!-- Dashboard Section -->
     <section class="dashboard" id="main-content">
         <div class="container">
-            <h2 class="section-title">Your Health Dashboard</h2>
+            <h2 class="section-title">Sample Health Dashboard</h2>
             <div class="dashboard-tabs">
                 <button class="tab-btn active">Today</button>
                 <button class="tab-btn">Weekly</button>
@@ -841,7 +840,7 @@
     </section>
 
     <!-- Athlete Skills Section -->
-    <section class="athlete-skills">
+    <section class="athlete-skills" id="skills">
         <div class="container">
             <h2 class="section-title">Athlete Skill Development</h2>
             <div class="skills-tabs">
@@ -853,7 +852,7 @@
             <div class="skills-content">
                 <div class="skill-card">
                     <h3><i class="fas fa-running" aria-hidden="true"></i> Vertical Jump Analysis</h3>
-                    <p>Record your jump to measure height, form, and power output. Our AI will analyze your technique and provide personalized feedback.</p>
+                    <p>Choose a skill to explore a simulated session. The demo never opens your camera.</p>
                     
                     <div class="skill-video">
                         <i class="fas fa-video" style="font-size: 3rem;"></i>
@@ -861,7 +860,7 @@
                     
                     <div class="video-controls">
                         <button class="video-btn" id="record-btn">
-                            <i class="fas fa-record-vinyl"></i> Record
+                            <i class="fas fa-record-vinyl"></i> Load example
                         </button>
                         <button class="video-btn" id="analyze-btn">
                             <i class="fas fa-robot"></i> Analyze
@@ -1039,7 +1038,7 @@
     </section>
 
     <!-- Goals Section -->
-    <section class="goals">
+    <section class="goals" id="goals">
         <div class="container">
             <h2 class="section-title">Your Health Goals</h2>
             <div class="goals-tabs">
@@ -1100,36 +1099,20 @@
     </section>
 
     <!-- AI Section -->
-    <section class="ai-section">
+    <section class="ai-section" id="assistant">
         <div class="container ai-container">
             <div class="ai-content">
-                <h2>AI-Powered Health Guidance</h2>
-                <p>Our advanced AI system analyzes your health data to provide personalized recommendations that evolve with your progress.</p>
-                <ul class="ai-features">
-                    <li><i class="fas fa-robot" aria-hidden="true"></i> Adaptive workout plans based on your performance</li>
-                    <li><i class="fas fa-apple-alt" aria-hidden="true"></i> Personalized nutrition recommendations</li>
-                    <li><i class="fas fa-brain" aria-hidden="true"></i> Continuous learning from your habits and preferences</li>
-                    <li><i class="fas fa-bell" aria-hidden="true"></i> Smart reminders to keep you on track</li>
-                    <li><i class="fas fa-chart-pie" aria-hidden="true"></i> Predictive analytics to forecast your progress</li>
-                    <li><i class="fas fa-video" aria-hidden="true"></i> On-device AI analysis of exercise form and technique</li>
-                </ul>
-                <button class="btn btn-outline">Explore AI Features</button>
+                <h2>Try the fitness assistant</h2>
+                <p>Type workout, jump or running to explore the sample dashboard. This scripted chat does not assess health or process video.</p>
+                <button class="btn btn-outline" onclick="document.querySelector('.chatbot-input input').focus()">Try the chat</button>
             </div>
             <div class="ai-chatbot">
                 <div class="chatbot-header">
                     <i class="fas fa-robot" aria-hidden="true"></i>
                     <h3>Fitzyouth Assistant · Scripted demo</h3>
                 </div>
-                <div class="chatbot-messages">
-                    <div class="message">
-                        <div class="bot-message">Hello! I'm your HealthSync AI assistant. How can I help you today?</div>
-                    </div>
-                    <div class="message">
-                        <div class="user-message">Can you analyze my jump technique?</div>
-                    </div>
-                    <div class="message">
-                        <div class="bot-message">I'd be happy to analyze your jump technique! Please record a video of your jump from the side view, and I'll provide feedback on your form, power output, and areas for improvement.</div>
-                    </div>
+                <div class="chatbot-messages" aria-live="polite">
+                    <div class="message"><div class="bot-message">Welcome! Try asking about the sample running session.</div></div>
                 </div>
                 <div class="chatbot-input">
                     <input type="text" placeholder="Ask me anything about health and fitness..." aria-label="Type your message for the AI assistant">
@@ -1141,51 +1124,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-column">
-                    <h3>Fitzyouth</h3>
-                    <p>Your all-in-one health and fitness tracking platform with AI-powered insights and recommendations.</p>
-                    <div class="social-icons">
-                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-                    </div>
-                </div>
-                <div class="footer-column">
-                    <h3>Features</h3>
-                    <ul>
-                        <li><a href="#">Activity Tracking</a></li>
-                        <li><a href="#">Sleep Analysis</a></li>
-                        <li><a href="#">Nutrition Planning</a></li>
-                        <li><a href="#">Workout Plans</a></li>
-                        <li><a href="#">Athlete Skill Development</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Pricing</a></li>
-                        <li><a href="#">Contact</a></li>
-                        <li><a href="#">FAQ</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h3>Newsletter</h3>
-                    <p>Subscribe to our newsletter to get health tips and special offers.</p>
-                    <form>
-                        <input type="email" placeholder="Your email address" aria-label="Your email address" style="padding: 12px; width: 100%; margin-bottom: 10px; border-radius: 5px; border: none;">
-                        <button class="btn btn-primary" style="width: 100%;">Subscribe</button>
-                    </form>
-                </div>
-            </div>
-            <div class="copyright">
-                <p>&copy; 2023 HealthSync. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
-            </div>
-        </div>
+        <div class="container">Fitzyouth · Sample data only · <a style="color:inherit" href="#home">Back to top</a></div>
     </footer>
 
     <script>
@@ -1393,16 +1332,61 @@
                 }
             });
 
-            // Tab switching
-            const tabButtons = document.querySelectorAll('.tab-btn');
-            tabButtons.forEach(button => {
-                button.addEventListener('click', () => {
-                    // Find the parent section to only toggle tabs within that section
-                    const parentSection = button.closest('section');
-                    const sectionTabs = parentSection.querySelectorAll('.tab-btn');
-                    sectionTabs.forEach(btn => btn.classList.remove('active'));
-                    button.classList.add('active');
+            const charts = [activityChart, sleepChart, nutritionChart, weightChart];
+            const daily = charts.map(chart => [...chart.data.datasets[0].data]);
+            const periods = [daily,
+              [[8021,6.3,394,48],[2,4.2,1.6,0.4],[28,48,24,19,14],[74,73.5,73.5,73,72.8,72.6,72.5]],
+              [[7632,5.9,371,43],[1.9,4,1.5,0.6],[29,46,25,17,16],[78,77,76,75,74,73,72.5]]];
+            const skills = [
+              ['Vertical jump','Height','24.3 in','22.1 in','Power','845 W'],
+              ['Running form','40-yard dash','5.12 s','5.42 s','Cadence','168 steps/min'],
+              ['Strength training','Repetitions','12','10','Load','15 kg'],
+              ['Agility drills','Shuttle time','9.8 s','10.2 s','Cones','6']
+            ];
+            const skill = document.querySelector('.skill-card');
+            const panel = skill.querySelector('.skill-analysis');
+            const preview = skill.querySelector('.skill-video');
+            preview.setAttribute('aria-live','polite');
+            let chosen = 0;
+            function renderSample(compare=false) {
+              const [title,metric,current,previous,other,value] = skills[chosen];
+              panel.style.display='block';
+              skill.querySelector('h3').textContent = title;
+              preview.textContent = title + ' · Sample session';
+              panel.querySelector('h4').textContent = compare ? 'Session comparison' : 'Example results';
+              const rows = panel.querySelectorAll('.analysis-metric');
+              const pairs = [[metric,current],[other,value],['Previous '+metric.toLowerCase(),previous],['Source','Fictional session']];
+              rows.forEach((row,i)=>{
+                row.style.display = i===2 && !compare ? 'none' : 'flex';
+                row.querySelectorAll('span').forEach((el,j)=>el.textContent=pairs[i][j]);
+              });
+            }
+            renderSample();
+            const goals = [[84.5,84,90.6,72,78,65],[81,76,89,85,75,62],[76,74,88,80,71,55]];
+            const original = Array.from(document.querySelectorAll('.progress-fill'),el=>el.textContent);
+            document.querySelectorAll('.tab-btn').forEach(button=>{
+              const parent = button.closest('section');
+              const tabs = [...parent.querySelectorAll('.tab-btn')];
+              const index = tabs.indexOf(button);
+              button.setAttribute('aria-pressed',String(index===0));
+              button.addEventListener('click',()=>{
+                tabs.forEach(tab=>{
+                  tab.classList.toggle('active',tab===button);
+                  tab.setAttribute('aria-pressed',String(tab===button));
                 });
+                if(parent.id==='main-content') {
+                  parent.querySelector('h2').textContent=['Sample Health Dashboard','Weekly sample averages','Monthly sample averages'][index];
+                  charts.forEach((chart,i)=>{
+                    chart.data.datasets[0].data=periods[index][i];
+                    chart.update();
+                  });
+                } else if(parent.id==='goals') {
+                  parent.querySelectorAll('.progress-fill').forEach((bar,i)=>{
+                    bar.style.width=goals[index][i]+'%';
+                    bar.textContent=index===0 ? original[i] : goals[index][i]+'% average';
+                  });
+                } else { chosen=index; renderSample(); }
+              });
             });
 
             // Chatbot simulation
@@ -1435,17 +1419,10 @@
                         const botMessageDiv = document.createElement('div');
                         botMessageDiv.className = 'message';
                         
-                        let response = '';
-                        if (message.toLowerCase().includes('jump') || message.toLowerCase().includes('vertical')) {
-                            response = 'I can analyze your vertical jump technique! Record a video from the side view, and I\'ll measure your jump height, analyze your form, and provide personalized tips for improvement.';
-                        } else if (message.toLowerCase().includes('run') || message.toLowerCase().includes('sprint')) {
-                            response = 'I can analyze your running form! Record a video of yourself running, and I\'ll assess your technique, stride length, and provide recommendations to improve efficiency and prevent injuries.';
-                        } else if (message.toLowerCase().includes('exercise') || message.toLowerCase().includes('workout')) {
-                            response = 'I can help with exercise guidance! Tell me what equipment you have available and your fitness goals, and I\'ll create a personalized workout plan for you.';
-                        } else {
-                            response = `I understand you're asking about "${message}". As your AI health assistant, I can analyze your athletic performance, provide personalized training recommendations, and help you track your progress toward your fitness goals.`;
-                        }
-                        
+                        const response = /jump|vertical/i.test(message) ? 'Select Jump Analysis and Compare to see two example heights.'
+                          : /run|sprint/i.test(message) ? 'Select Running Form under Athlete Skills to compare two sample sprint times.'
+                          : /exercise|workout/i.test(message) ? 'I can help with exercise examples. Open Athlete Skills and try Strength Training.'
+                          : 'Try asking about a workout, running or a jump. This demo only responds to these topics.';
                         botMessageDiv.classList.add('bot-message');
                         botMessageDiv.textContent = response;
                         chatMessages.appendChild(botMessageDiv);
@@ -1461,24 +1438,12 @@
             const analyzeBtn = document.getElementById('analyze-btn');
             const compareBtn = document.getElementById('compare-btn');
             
-            recordBtn.addEventListener('click', function() {
-                alert('Recording started... (This is a simulation. In a real app, this would access your camera.)');
-                setTimeout(function() {
-                    alert('Recording completed! Video saved for analysis.');
-                }, 2000);
+            recordBtn.addEventListener('click',()=>{
+              preview.textContent = skills[chosen][0] + ' example loaded. Select Analyze or Compare.';
+              panel.style.display='none';
             });
-            
-            analyzeBtn.addEventListener('click', function() {
-                alert('Analyzing your exercise technique using AI...');
-                setTimeout(function() {
-                    document.querySelector('.skill-analysis').style.display = 'block';
-                    alert('Analysis complete! Check the results below.');
-                }, 3000);
-            });
-            
-            compareBtn.addEventListener('click', function() {
-                alert('Opening comparison view with professional athlete technique...');
-            });
+            analyzeBtn.addEventListener('click',()=>renderSample());
+            compareBtn.addEventListener('click',()=>renderSample(true));
 
             // Accessibility features
             const contrastBtn = document.getElementById('contrast-btn');
