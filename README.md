@@ -2,7 +2,11 @@
 
 [Explore the live prototype](https://avinash7981.github.io/SIH/)
 
-Fitzyouth is a Smart India Hackathon fitness dashboard prototype. It illustrates how exercise, nutrition and activity summaries could fit into a single interface.
+Compare activity, sleep, nutrition and weight trends in this Smart India Hackathon fitness prototype.
+
+![Fitzyouth — The weekly view compares sample activity and sleep patterns with nutrition and weight trends.](docs/screenshots/fitzyouth.png)
+
+*The weekly view compares sample activity and sleep patterns with nutrition and weight trends.*
 
 ## Technology stack
 
